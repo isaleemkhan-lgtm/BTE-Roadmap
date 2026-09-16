@@ -7,7 +7,7 @@ def get_grade_band(score):
         return "Pass"
     else:
         return "Fail"
-scores = [86,74, 78]
+scores = [86, 74, 78]
 for score in scores:
     band = get_grade_band(score)
     print(f"{score} : {band}")
