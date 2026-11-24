@@ -17,7 +17,7 @@ c=np.zeros(N)
 c[0] = 1.0
 c[-1] = 1.0
 
-n_steps = 40
+n_steps = 60
 c_start= c.copy()
 for step in range(n_steps):
     c_new = c.copy()
