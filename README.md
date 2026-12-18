@@ -38,7 +38,7 @@ In progress / planned:
 ## Running it
 
     pip install numpy matplotlib
-    python src/diffusion.py
+    python "Diffusion Project/project19.py"
 
 ## Author
 
